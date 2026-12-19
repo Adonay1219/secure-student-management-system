@@ -36,12 +36,15 @@ desktop.ini
 application-local.properties
 application-local.yml
 
-# Local databases and backups
+# Local databases and database backups
 *.db
 *.sqlite
 *.sqlite3
 *.db-journal
 *.bak
+*.dump
+*.sql.gz
+*.backup
 
 # Temporary files
 *.tmp

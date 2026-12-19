@@ -52,7 +52,7 @@ Student accounts and a student self-service portal are outside the initial proje
 | Programming language | Java (JDK 21) |
 | Backend framework | Spring Boot |
 | Security framework | Spring Security |
-| Database | SQLite |
+| Database | PostgreSQL |
 | Database access | Spring JDBC |
 | Frontend | Thymeleaf, HTML, CSS, Bootstrap |
 | Build tool | Maven |
